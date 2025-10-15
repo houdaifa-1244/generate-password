@@ -1,3 +1,4 @@
+
 const passwrdBox = document.getElementById("password")
 const lenght = 12;
 
@@ -25,6 +26,7 @@ function copyPassword(){
     
 
 }
+
 
 
 
